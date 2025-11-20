@@ -1,3 +1,10 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
 figure img{
     width: 200px;
     height: auto;
@@ -7,4 +14,79 @@ figure img{
     width: 100px;
     height: auto;
     
+}
+
+h1{
+    color: #008768;
+    color: rgb(0,135,104);
+}
+
+nav{
+    background-color: #008768;
+}
+
+a{
+    color: #70C985;
+}
+
+nav ol{
+    list-style-type: none;
+}
+
+nav ol li{
+    display: inline;
+    padding-right: 20px;
+}
+
+nav{
+    padding: 20px;
+    grid-area: na;
+}
+
+figure{
+    grid-area: fi;
+}
+
+header{
+    grid-area: he;
+}
+
+footer{
+    grid-area: fo;
+}
+
+figure{
+    grid-area: fi;
+}
+
+#bal{
+    grid-area: bt;
+}
+
+#fotartalom{
+    grid-area: k;
+    display: grid;
+    grid-template-areas: 
+    'bt bt fi';
+}
+
+#fo{
+    
+}
+
+
+main{
+    width: 97%;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-areas: 
+    'he he he'
+    'na na na'
+    'bt bt fi'
+    'fo fo fo'
+}
+
+h1,h2{
+    margin-left: 10px;
 }
